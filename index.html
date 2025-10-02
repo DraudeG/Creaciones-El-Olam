@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creaciones El Olam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="Logo" class="logo-img">
+      <div>
+        <h1>Creaciones El Olam</h1>
+        <p class="slogan">Hecho con amor y tradición</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#quienes">Quiénes Somos</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+    <div class="actions">
+      <button id="cart-btn" class="cart-btn">
+        🛒 Carrito <span id="cart-count">0</span>
+      </button>
+
+      <a href="https://wa.me/573243949160" target="_blank" class="whatsapp-btn">
+        💬 WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="section">
+      <h2>En Creaciones El Olam</h2>
+      <p>Fabricamos sillas mecedoras artesanales que combinan comodidad, elegancia y tradición.
+         Cada pieza está hecha a mano por artesanos expertos, utilizando materiales seleccionados y acabados de alta calidad, garantizando resistencia y durabilidad.
+         Nuestras mecedoras no solo son un mueble, son un espacio para descansar, disfrutar y compartir momentos únicos.
+         Ofrecemos diseños personalizados que se adaptan a tus gustos y necesidades, brindándote el equilibrio perfecto entre arte, confort y estilo.</p>
+    </section>
+
+    <section id="quienes" class="section">
+      <h2>Quiénes Somos</h2>
+      <p>Somos una empresa la cual creemos que una mecedora no es solo un mueble: es un refugio de descanso, un lugar para compartir recuerdos y un símbolo de tradición.
+         Somos artesanos que, con paciencia y dedicación, damos vida a cada silla mecedora artesanal, cuidando cada detalle para que disfrutes de comodidad, calidez y un toque único en tu hogar.
+         Nuestro propósito es simple: que cada mecedora que fabricamos se convierta en parte de tu historia, acompañando tus momentos de tranquilidad, tus charlas con la familia y esas pausas que merecen ser inolvidables.</p>
+    </section>
+
+    <section id="productos" class="section">
+      <h2>Productos</h2>
+      <div class="products">
+        <div class="product">
+          <img src="img/producto1.png" alt="Silla Artesanal Hexagonal">
+          <h3>Silla Artesanal Hexagonal</h3>
+          <p>$250,000</p>
+          <button class="add-to-cart" data-name="Silla Artesanal Hexagonal" data-price="250000">Agregar al carrito</button>
+        </div>
+        <div class="product">
+          <img src="img/producto2.jpeg" alt="Silla Artesanal Redonda Premiun">
+          <h3>Silla Artesanal Redonda</h3>
+          <p>$260,000</p>
+          <button class="add-to-cart" data-name="Silla Artesanal Redonda Premiun" data-price="260000">Agregar al carrito</button>
+        </div>
+        <div class="product">
+          <img src="img/producto3.jpeg" alt="Silla Artesanal Hexagonal Premiun">
+          <h3>Silla Artesanal Hexagonal</h3>
+          <p>$280,000</p>
+          <button class="add-to-cart" data-name="Silla Artesanal Hexagonal Premiun" data-price="280000">Agregar al carrito</button>
+        </div>
+        <div class="product">
+          <img src="img/producto4.jpeg" alt="Silla Artesanal Tradicional Premiun">
+          <h3>Silla Artesanal Tradicional</h3>
+          <p>$200,000</p>
+          <button class="add-to-cart" data-name="Silla Artesanal Tradicional Premiun" data-price="200000">Agregar al carrito</button>
+        </div>
+        <div class="product">
+          <img src="img/producto5.jpg" alt="Silla Artesanal Redonda">
+          <h3>Silla Artesanal Redonda</h3>
+          <p>$230,000</p>
+          <button class="add-to-cart" data-name="Silla Artesanal Redonda" data-price="230000">Agregar al carrito</button>
+        </div>
+        <div class="product">
+          <img src="img/producto6.png" alt="Silla Artesanal Tradicional">
+          <h3>Silla Artesanal Tradicional</h3>
+          <p>$170,000</p>
+          <button class="add-to-cart" data-name="Silla Artesanal Tradicional" data-price="170000">Agregar al carrito</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <h2>Contacto</h2>
+      <p>Email: creacioneselolam2@gmail.com</p>
+      <p>WhatsApp: +57 324 394 9160</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Creaciones El Olam, Derechos Reservados</p>
+  </footer>
+
+  <aside id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h3>Carrito de Compras</h3>
+      <span id="close-cart" class="close-cart">&times;</span>
+    </div>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <p>Total: $<span id="cart-total">0</span></p>
+      <button id="checkout-btn">Finalizar Compra</button>
+      <button id="clear-cart">Vaciar Carrito</button>
+    </div>
+  </aside>
+
+  <div id="checkout-modal" class="modal">
+    <div class="modal-content">
+      <h3>Confirmar Pedido</h3>
+      <ul id="checkout-summary"></ul>
+      <p>Total: $<span id="checkout-total">0</span></p>
+      <button id="whatsapp-order" class="checkout-btn">Enviar por WhatsApp</button>
+      <button id="cancel-checkout" class="secondary-btn">Cancelar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <a href="https://wa.me/573243949160" target="_blank" class="whatsapp-float">
+  💬
+  </a>
+
+</body>
+</html>

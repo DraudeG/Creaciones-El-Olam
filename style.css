@@ -1,0 +1,252 @@
+:root {
+  --bg: #e0d8d0;
+  --header-bg: #aa5b26;
+  --accent: #f09469;
+  --text: #3b2a20;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--header-bg);
+  color: #fff;
+  padding: 0.8rem 2rem;
+}
+.logo { display: flex; align-items: center; gap: 1rem; }
+.logo-img { height: 70px; }
+.logo h1 { margin: 0; font-size: 1.3rem; }
+.slogan { margin: 0; font-size: 0.8rem; opacity: 0.9; }
+.nav a { color: #fff; margin: 0 0.8rem; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.cart-btn {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.cart-btn:hover { background: #8a3e1f; }
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.whatsapp-btn {
+  background: #25D366;
+  color: #fff;
+  border: 0;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+.whatsapp-btn:hover {
+  background: #1ebe57;
+}
+
+
+
+/* Sections */
+.section { padding: 2rem; }
+.section h2 { color: var(--accent); }
+.products { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.product {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 200px;
+  background: #fff;
+}
+.product img { width: 100%; border-radius: 6px; }
+
+/* Footer */
+.site-footer {
+  background: var(--header-bg);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Carrito lateral */
+.cart-panel {
+  position: fixed;
+  top: 0; right: -400px;
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 5px rgba(0,0,0,0.3);
+  transition: right 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+}
+.cart-panel.open { right: 0; }
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--header-bg);
+  color: #fff;
+  padding: 1rem;
+}
+.cart-header h3 { margin: 0; }
+.close-cart { cursor: pointer; font-size: 1.5rem; }
+#cart-items { flex: 1; list-style: none; margin: 0; padding: 1rem; overflow-y: auto; }
+.cart-footer { padding: 1rem; border-top: 1px solid #ccc; }
+.cart-footer button {
+  width: 100%; margin-top: 0.5rem;
+  padding: 0.5rem; border: 0; border-radius: 6px;
+  cursor: pointer; font-weight: bold;
+}
+#checkout-btn { background: var(--accent); color: #fff; }
+#checkout-btn:hover { background: #8a3e1f; }
+#clear-cart { background: #d9534f; color: #fff; }
+#clear-cart:hover { background: #c9302c; }
+
+/* Ítems del carrito */
+#cart-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+.cart-item-info { flex: 1; }
+.cart-item-actions { display: flex; align-items: center; gap: 0.4rem; }
+.cart-item-actions button {
+  padding: 0.2rem 0.5rem;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.cart-item-actions .remove-btn {
+  background: #d9534f; color: #fff;
+}
+.cart-item-actions .remove-btn:hover { background: #c9302c; }
+.cart-item-actions .qty-btn {
+  background: var(--accent); color: #fff;
+}
+.cart-item-actions .qty-btn:hover { background: #8a3e1f; }
+
+/* Modal general */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+.modal-content h3 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+.modal-content ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+.modal-content ul li { margin-bottom: 0.5rem; }
+.checkout-btn { background: var(--accent); color: #fff; }
+.checkout-btn:hover { background: #8a3e1f; }
+.secondary-btn { background: #ccc; color: #333; }
+.secondary-btn:hover { background: #bbb; }
+
+/* Botón flotante de WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: #fff;
+  font-size: 1.8rem;
+  text-align: center;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  line-height: 55px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  z-index: 3000;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.whatsapp-float:hover {
+  background: #1ebe57;
+  transform: scale(1.1);
+}
+
+/* Solo se muestra en pantallas pequeñas */
+@media (max-width: 768px) {
+  .whatsapp-float {
+    display: block;
+  }
+  .whatsapp-btn {
+    display: none; /* Ocultamos el botón del header en móviles */
+  }
+}
+/* Botón hamburguesa */
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 1.8rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 70px; /* debajo del header */
+    right: 0;
+    background: var(--header-bg);
+    flex-direction: column;
+    width: 200px;
+    padding: 1rem;
+    display: none;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav a {
+    margin: 0.5rem 0;
+  }
+}
+
